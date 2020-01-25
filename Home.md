@@ -18,7 +18,9 @@
 
 # 構成
 
-# 作者
+# 連絡先
+質問等はこちらにお願いします  
+
 高名 典雅(Takana Norimasa)  
 Mail    : j17423@kisarazu.kosen-ac.jp(official) or seigenkousya@outlook.jp   
 github	: [Takana-Norimasa](https://github.com/Takana-Norimasa)  
