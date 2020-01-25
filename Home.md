@@ -18,6 +18,12 @@
 
 # 構成
 
+# 作者
+高名 典雅(Takana Norimasa)  
+Mail    : j17423@kisarazu.kosen-ac.jp(official) or seigenkousya@outlook.jp   
+github	: [Takana-Norimasa](https://github.com/Takana-Norimasa)  
+Twitter	: [@seigenkousya_](https://twitter.com/Seigenkousya_)  
+
 **next:準備編1 機能を考えよう**
 
 
