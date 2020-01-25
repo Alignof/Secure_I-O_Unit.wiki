@@ -2,7 +2,7 @@
  # 目次
 - [Home](https://github.com/Takana-Norimasa/Secure_I-O_Unit/wiki)
  # 1章 入力装置
-   - [1章に入る前に](https://github.com/Takana-Norimasa/Secure_I-O_Unit/wiki/%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB)
+   - [1章に入る前に](https://github.com/Takana-Norimasa/Secure_I-O_Unit/wiki/1%E7%AB%A0%E3%81%AB%E5%85%A5%E3%82%8B%E5%89%8D%E3%81%AB)
    - [準備編1 機能と機構を考えよう](https://github.com/Takana-Norimasa/Secure_I-O_Unit/wiki/%E6%BA%96%E5%82%99%E7%B7%A81-%E6%A9%9F%E8%83%BD%E3%81%A8%E6%A9%9F%E6%A7%8B%E3%82%92%E8%80%83%E3%81%88%E3%82%88%E3%81%86)
    - [準備編2 材料を揃えよう](https://github.com/Takana-Norimasa/Secure_I-O_Unit/wiki/%E6%BA%96%E5%82%99%E7%B7%A82-%E6%9D%90%E6%96%99%E3%82%92%E6%8F%83%E3%81%88%E3%82%88%E3%81%86)
    - [準備編3 開発環境を整えよう](https://github.com/Takana-Norimasa/Secure_I-O_Unit/wiki/%E6%BA%96%E5%82%99%E7%B7%A83-%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%82%92%E6%95%B4%E3%81%88%E3%82%88%E3%81%86)
