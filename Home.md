@@ -25,8 +25,9 @@
 
 高名 典雅(Takana Norimasa)  
 Mail    : j17423@kisarazu.kosen-ac.jp(official) or seigenkousya@outlook.jp   
-github	: [Takana-Norimasa](https://github.com/Takana-Norimasa)  
 Twitter	: [@seigenkousya_](https://twitter.com/Seigenkousya_)  
+github	: [Takana-Norimasa](https://github.com/Takana-Norimasa)  
+
 
 **next:[準備編1 機能を考えよう](https://github.com/Takana-Norimasa/Secure_I-O_Unit/wiki/%E6%BA%96%E5%82%99%E7%B7%A81-%E6%A9%9F%E8%83%BD%E3%81%A8%E6%A9%9F%E6%A7%8B%E3%82%92%E8%80%83%E3%81%88%E3%82%88%E3%81%86)**
 
