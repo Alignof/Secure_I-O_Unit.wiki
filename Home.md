@@ -34,7 +34,7 @@
 
 高名 典雅(Takana Norimasa)  
 Mail    : j17423@kisarazu.kosen-ac.jp(official) or seigenkousya@outlook.jp   
-Twitter	: [@seigenkousya_](https://twitter.com/Seigenkousya_)  
+Twitter	: [@303_See_0ther](https://twitter.com/303_See_0ther)  
 github	: [Takana-Norimasa](https://github.com/Takana-Norimasa)  
 
 
