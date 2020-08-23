@@ -32,8 +32,7 @@
 # 連絡先
 質問等はこちらにお願いします  
 
-高名 典雅(Takana Norimasa)  
-Mail    : j17423@kisarazu.kosen-ac.jp(official) or seigenkousya@outlook.jp   
+Mail    : j17423@kisarazu.kosen-ac.jp  
 Twitter	: [@303_See_0ther](https://twitter.com/303_See_0ther)  
 github	: [Takana-Norimasa](https://github.com/Takana-Norimasa)  
 
